@@ -1,0 +1,328 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+.header{
+    padding-top: 30px;
+}
+.container{
+    max-width: 1180px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.header__nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.header__list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+.header__link{
+    color: rgba(115, 115, 115, 1);
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 21px;
+    text-decoration: none;
+}
+@media (max-width:600px) {
+    .header__list{
+        display: none;
+    }  
+} 
+.hero{
+    padding-top: 40px;
+}
+.hero__wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero__texbox{
+    width: 676px;
+}
+.hero__title{
+    color: #000000;
+    font-family: "Roboto";
+    font-size: 50px;
+    font-weight: 900;
+    line-height: 59px;
+    margin-bottom: 59px;
+}
+.hero__btn{
+    /* Rectangle 1 */
+    width: 179px;
+    border-radius: 7px;
+    border: none;
+    background: linear-gradient(135.87deg, rgba(185, 1, 96, 1),rgba(46, 49, 146, 1) 100%);
+    padding: 15px 0;
+    color: rgba(255, 255, 255, 1);
+    font-family: "Roboto";
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 23px;
+    transition: 0.5s ease-in-out;
+}
+.hero__btn:hover{
+    background: linear-gradient(135.87deg, rgb(19, 151, 4),rgb(255, 128, 0) 100%)
+}
+.header__link:hover{
+    color: orange;
+}
+@media(max-width:680px){
+    .hero__img{
+        display: none;
+    }
+    .hero__texbox{
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+
+
+
+
+
+@media (max-width:950px){
+    .hero__img{
+        max-width: 368px;
+        width: 100%;
+    }
+    .hero__title{
+        font-size: 40px;
+    }
+}
+.eva{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+.eva__tittle{ 
+    font-family: "Roboto";
+    font-size: 50px;
+    font-weight: 400;
+    line-height: 59px;
+    text-align: center; 
+    margin-bottom: 93px;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 84px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 344px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    font-size: 20px;
+    font-weight: 800;
+    margin: 16px 20px 10px;
+    color: #000;
+    position: relative;
+}
+
+.card:hover h3::after {
+    width: 60%;
+}
+
+.card h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 3px;
+    background: #ff5252;
+    transition: width 0.3s ease;
+}
+
+.card p {
+    font-size: 14px;
+    color: #444;
+    margin: 0 20px 20px;
+    line-height: 1.5;
+}
+
+@media (max-width: 992px) {
+    .cards {
+        gap: 20px;
+    }
+    .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 10px;
+    }
+    .card {
+        width: 100%;
+    }
+    .card img {
+        height: 160px;
+    }
+    .card h3 {
+        font-size: 18px;
+    }
+    .card p {
+        font-size: 13px;
+    }
+}
+.yillar{
+    margin-top: 250px;
+}
+.contentcha{
+    width: 1900px;
+    height: 357px;
+    margin: 0 auto;
+    background: linear-gradient(141.88deg, rgba(212, 20, 90, 0.25),rgba(46, 49, 146, 0.25) 100%);
+}
+.div{
+    width: 500px;
+    height: 187px;
+    border-radius: 9px;
+    box-shadow: 0px 0px 30px 0px rgba(0, 0, 0, 0.25);
+    background: rgba(255, 255, 255, 1);
+    margin-top: 100px;
+}
+
+/* asosiy konteyner */
+.reviews {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 40px;
+}
+
+/* har bir sharh kartasi */
+.review {
+    position: relative;
+    background: #fff;
+    width: 536px;
+    height: 187px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    padding: 60px 20px 20px;
+    text-align: center;
+}
+
+
+
+/* avatar rasmi */
+.avatar {
+    position: absolute;
+    top: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 93px;
+    height: 106px;
+    margin-top: -30px;
+    
+    
+    
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* matn */
+.text {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.4;
+    margin: 0;
+}
+
+.footer {
+    padding: 40px 20px;
+    background-color: #fff;
+    margin-top: 200px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1000px;
+    margin: 0 auto;
+    gap: 40px;
+    flex-wrap: wrap; /* Kichik ekranda ustunlar pastga tushadi */
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 250px; /* Eng kichik kenglik */
+}
+
+.footer-column h3 {
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.footer-column p {
+    font-size: 14px;
+    margin: 5px 0;
+    line-height: 1.4;
+}
+
+.social-link {
+    font-size: 32px;
+    color: #c13584; /* Instagram rang */
+    text-decoration: none;
+    transition: transform 0.2s;
+}
+
+.social-link:hover {
+    transform: scale(1.1);
+}
+
+/* 📱 Responsive dizayn */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    
+    .footer-column {
+        min-width: 100%;
+    }
+    
+    .social-link {
+        font-size: 40px;
+    }
+}
